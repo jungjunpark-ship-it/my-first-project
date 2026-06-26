@@ -16,7 +16,7 @@ cd my-first-project
 - Clean project structure
 - Ready for contributions
 
-## Contibuting
+## Contributing
 
 1. Fork this repository
 2. Create a new branch (`git checkout -b feature/your-feature`)
